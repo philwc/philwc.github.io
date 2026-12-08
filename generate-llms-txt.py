@@ -160,7 +160,7 @@ def build_llms_txt(data):
     lines.append(summary)
     lines.append("")
 
-    desc = f"{data.name} is a {data.title} working at {data.employer}."
+    desc = f"{data.name} works at {data.employer} as {data.title}."
     if data.primary_tech:
         tech_list = ", ".join(data.primary_tech[:-1]) + f", and {data.primary_tech[-1]}" if len(data.primary_tech) > 1 else data.primary_tech[0]
         desc += f" Specialising in {tech_list}."

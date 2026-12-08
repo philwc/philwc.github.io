@@ -1,8 +1,8 @@
 # Phil Wright-Christie
 
-> Cloud Capability Lead at KPMG UK. Google Cloud Authorised Trainer.
+> Google Cloud Technical Director at NTT DATA. Google Cloud Authorised Trainer.
 
-Phil Wright-Christie is a Cloud Capability Lead working at KPMG UK. Specialising in Google Cloud Platform, Terraform, Python, Gemini, and Kubernetes.
+Phil Wright-Christie works at NTT DATA as Google Cloud Technical Director. Specialising in Google Cloud Platform, Terraform, Python, Gemini, and Kubernetes.
 
 ## Certifications
 
